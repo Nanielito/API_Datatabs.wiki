@@ -1,0 +1,7 @@
+* Usuario (User)
+  * Crear administrador (Create admin user)
+  * ¿Existe usuario? (User exists?)
+  * ¿Existe correo? (E-Mail exists?)
+  * Crear usuario (Create user)
+  * Modificar usuario (Update user)
+  * Modificar estado usuario (Update user status)
