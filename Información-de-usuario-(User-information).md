@@ -1,0 +1,5 @@
+* Información de usuario (User information)
+  * Buscar información de usuario (Search user information)
+  * Buscar información resumida de usuario (Search user resume information)
+  * Crear información de usuario (Create user information)
+  * Modificar información de usuario (Update user information)
