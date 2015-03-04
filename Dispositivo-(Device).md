@@ -1,0 +1,6 @@
+* Dispositivo (Device)
+  * Buscar dispositivo (Search device)
+  * Crear dispositivo (Create device)
+  * Modificar dispositivo (Update device)
+  * Asociar dispositivo a sucursal (Associate device to a branch office)
+  * Validar dispositivo (Validate device)
