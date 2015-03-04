@@ -8,6 +8,7 @@
   * ¿Existe correo? (E-Mail exists?)
   * Crear usuario (Create user)
   * Modificar usuario (Update user)
+  * Modificar contraseña (Update password)
   * Modificar estado usuario (Update user status)
 3. [[Información de usuario (User information)|http://github.com/Nanielito/API_PM_AppTabs/wiki/Informaci%C3%B3n-de-usuario-(User-information)]]
   * Buscar información de usuario (Search user information)
