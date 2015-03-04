@@ -1,4 +1,57 @@
-* Evento (Event)
-  * Buscar evento (Search event)
-  * Crear evento (Create event)
-  * Modificar evento (Update event)
+* Buscar evento (Search event)
+```
+
+```
+* Crear evento (Create event)
+```
+HttpPost
+Creates an event.
+@param
+    A JSON request body:
+    {
+        "param"       : "Base64EncodeString(xxxxy0z1-0000-zzz0-xyxy-10yy0xxy|1)",  A string in Base64 that represents an user session or id related to the user that creates the request.
+        "nombre"      : "XXXXX",                                                   A string that represents the name related the event which we want to create.
+        "descripcion" : "XXXXX",                                                   A string that represents the resume related to the event which we want to create. This field can be optional.
+        "fechaInicio" : "YYYY-MM-DD HH:mm:ss",                                     A string that represents the start datetime related to the event which we want to create.
+        "fechaFin"    : "YYYY-MM-DD HH:mm:ss"                                      A string that represents the end datetime related to the event which we want to create. This field can be optional.
+    }
+@return
+    A JSON string:
+    {
+        "msg" : "OK - Base64EncodeString(event id)"
+    }
+@error
+    A JSON string:
+    {
+        "msg" : "Error description"
+    }
+    Or an exception.
+```
+* Modificar evento (Update event)
+```
+HttpPut
+Updates an event.
+@param
+    A request url parameter (an id in Base64 related to the event that we want to update).
+@param
+    A JSON request body (fields to update should be set with a value):
+    {
+        "param"       : "Base64EncodeString(xxxxy0z1-0000-zzz0-xyxy-10yy0xxy|1)",  A string in Base64 that represents an user session or id related to the user that creates the request.
+        "nombre"      : "XXXXX",                                                   A string that represents the name related the event which we want to create.
+        "descripcion" : "XXXXX",                                                   A string that represents the resume related to the event which we want to create.
+        "fechaInicio" : "YYYY-MM-DD HH:mm:ss",                                     A string that represents the start datetime related to the event which we want to create.
+        "fechaFin"    : "YYYY-MM-DD HH:mm:ss",                                     A string that represents the end datetime related to the event which we want to create.
+        "activo"      : 0                                                          An integer that represents the status (1 for active and 0 for inactive) related to the event which we want to create.
+    }
+@return
+    A JSON string:
+    {
+        "msg" : "OK - Base64EncodeString(event id)"
+    }
+@error
+    A JSON string:
+    {
+        "msg" : "Error description"
+    }
+    Or an exception.
+```
