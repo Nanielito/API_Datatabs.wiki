@@ -1,4 +1,4 @@
-* Buscar empresa (Search company)
+* Buscar empresa (Get company)
 ```
 
 ```
@@ -30,7 +30,6 @@ Creates a company.
     {
         "msg" : "Error description"
     }
-    Or an exception.
 ```
 * Modificar empresa (Update company)
 ```
@@ -62,5 +61,4 @@ Updates a company.
     {
         "msg" : "Error description"
     }
-    Or an exception.
 ```
