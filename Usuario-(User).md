@@ -1,4 +1,5 @@
 * Crear administrador (Create admin user)
+Call: _URL:PORT/usuario/admin_
 ```
 HttpGet
 Creates an administrator user.
@@ -14,6 +15,7 @@ Creates an administrator user.
     }
 ```
 * ¿Existe usuario? (User exists?)
+Call: _URL:PORT/usuario/usuario/user_
 ```
 HttpGet
 Checks if an user name exists.
@@ -31,6 +33,7 @@ Checks if an user name exists.
     }
 ```
 * ¿Existe correo? (E-Mail exists?)
+Call: _URL:PORT/usuario/correo/email_
 ```
 HttpGet
 Checks if an email exists.
@@ -48,6 +51,7 @@ Checks if an email exists.
     }
 ```
 * Crear usuario (Create user)
+Call: _URL:PORT/usuario_
 ```
 HttpPost
 Creates an user.
@@ -73,6 +77,7 @@ Creates an user.
     }
 ```
 * Modificar usuario (Update user)
+Call: _URL:PORT/usuario/id_
 ```
 HttpPut
 Updates an user name related to an user.
@@ -97,6 +102,7 @@ Updates an user name related to an user.
     }
 ```
 * Modificar contraseña (Update password)
+Call: _URL:PORT/usuario/contrasena/id_
 ```
 HttpPut
 Updates a password related to an user.
