@@ -1,4 +1,4 @@
-* Buscar evento (Search event)
+* Buscar evento (Get event)
 ```
 
 ```
@@ -25,7 +25,6 @@ Creates an event.
     {
         "msg" : "Error description"
     }
-    Or an exception.
 ```
 * Modificar evento (Update event)
 ```
@@ -53,5 +52,4 @@ Updates an event.
     {
         "msg" : "Error description"
     }
-    Or an exception.
 ```
