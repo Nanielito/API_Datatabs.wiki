@@ -1,7 +1,7 @@
 * Autenticar (Authenticate)  
+Call: __URL:PORT/sesion/autenticar__
 ```
 HttpPost
-Call: __URL:PORT/sesion/autenticar__
 Creates a session unique id.
 @param
     A JSON request body:
@@ -23,9 +23,9 @@ Creates a session unique id.
     }
 ```
 * Reautenticar (Re-authenticate)
+Call: __URL:PORT/sesion/reautenticar__
 ```
 HttpPost
-Call: __URL:PORT/sesion/reautenticar__
 Updates a session unique id previously created.
 @param 
     A JSON request body:
@@ -46,9 +46,9 @@ Updates a session unique id previously created.
     }
 ```
 * Desautenticar (De-authenticate)
+Call: __URL:PORT/sesion/desautenticar__
 ```
 HttpPost
-Call: __URL:PORT/sesion/desautenticar__
 Disables a session unique id previously created.
 @param 
     A JSON request body:
