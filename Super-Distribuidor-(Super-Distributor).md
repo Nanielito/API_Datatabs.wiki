@@ -1,4 +1,4 @@
-* Buscar super distribuidor (Search super distributor)
+* Buscar super distribuidor (Get super distributor)
 ```
 ```
 * Crear super distribuidor (Create super distributor)
@@ -28,7 +28,6 @@ Creates a super distributor.
     {
         "msg" : "Error description"
     }
-    Or an exception.
 ```
 * Modificar super distribuidor (Update super distributor)
 ```
@@ -60,5 +59,4 @@ Updates a super distributor.
     {
         "msg" : "Error description"
     }
-    Or an exception.
 ```
