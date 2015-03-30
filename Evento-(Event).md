@@ -53,3 +53,26 @@ Updates an event.
         "msg" : "Error description"
     }
 ```
+* Asociar evento a sucursal (Associate an event to a branch office)
+```
+HttpPut
+Creates a relation between an event and a branch office.
+@param
+    A request url parameter (an id in Base64 related to the event that we want to associate to the branch office).
+@param
+    A JSON request body (fields to update should be set with a value):
+    {
+        "param"    : "Base64EncodeString(xxxxy0z1-0000-zzz0-xyxy-10yy0xxy|1)",  A string in Base64 that represents an user session or id related to the user that creates the request.
+        "sucursal" : "XXXXX"                                                    An integer identifier that represents the branch office that we will associate to the event.
+    }
+@return
+    A JSON string:
+    {
+        "msg" : "OK - Base64EncodeString(relation id)"
+    }
+@error
+    A JSON string:
+    {
+        "msg" : "Error description"
+    }
+```
