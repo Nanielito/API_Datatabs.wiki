@@ -1,5 +1,5 @@
 * Autenticar (Authenticate)  
-Call: __URL:PORT/sesion/autenticar
+Call: _URL:PORT/sesion/autenticar_
 ```
 HttpPost
 Creates a session unique id.
@@ -23,7 +23,7 @@ Creates a session unique id.
     }
 ```
 * Reautenticar (Re-authenticate)
-Call: __URL:PORT/sesion/reautenticar__
+Call: _URL:PORT/sesion/reautenticar_
 ```
 HttpPost
 Updates a session unique id previously created.
@@ -46,7 +46,7 @@ Updates a session unique id previously created.
     }
 ```
 * Desautenticar (De-authenticate)
-Call: __URL:PORT/sesion/desautenticar__
+Call: _URL:PORT/sesion/desautenticar_
 ```
 HttpPost
 Disables a session unique id previously created.
