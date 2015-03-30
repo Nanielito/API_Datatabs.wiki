@@ -20,7 +20,6 @@ Creates a session unique id.
     {
         "msg" : "Error description"
     }
-    Or an exception.
 ```
 * Reautenticar (Re-authenticate)
 ```
@@ -43,7 +42,6 @@ Updates a session unique id previously created.
     {
         "msg" : "Error description"
     }
-    Or an exception.
 ```
 * Desautenticar (De-authenticate)
 ```
@@ -64,5 +62,4 @@ Disables a session unique id previously created.
     {
         "msg" : "Error description"
     }
-    Or an exception.
 ```
