@@ -1,5 +1,5 @@
 * Autenticar (Authenticate)  
-Call: __URL:PORT/sesion/autenticar__
+Call: __URL:PORT/sesion/autenticar
 ```
 HttpPost
 Creates a session unique id.
