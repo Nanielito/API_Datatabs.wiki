@@ -12,7 +12,6 @@ Creates an administrator user.
     {
         "msg" : "Error description"
     }
-    Or an exception.
 ```
 * ¿Existe usuario? (User exists?)
 ```
@@ -26,7 +25,10 @@ Checks if an user name exists.
         "msg" : true (or false)
     }
 @error
-    An exception.
+    A JSON string:
+    {
+        "msg" : "Error description"
+    }
 ```
 * ¿Existe correo? (E-Mail exists?)
 ```
@@ -40,7 +42,10 @@ Checks if an email exists.
         "msg" : true (or false)
     }
 @error
-    An exception.
+    A JSON string:
+    {
+        "msg" : "Error description"
+    }
 ```
 * Crear usuario (Create user)
 ```
@@ -66,7 +71,6 @@ Creates an user.
     {
         "msg" : "Error description"
     }
-    Or an exception.
 ```
 * Modificar usuario (Update user)
 ```
@@ -91,7 +95,6 @@ Updates an user name related to an user.
     {
         "msg" : "Error description"
     }
-    Or an exception.
 ```
 * Modificar contraseña (Update password)
 ```
@@ -115,7 +118,6 @@ Updates a password related to an user.
     {
         "msg" : "Error description"
     }
-    Or an exception. 
 ```
 * Modificar estado usuario (Update user status)
 ```
