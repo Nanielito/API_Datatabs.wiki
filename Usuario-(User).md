@@ -1,4 +1,4 @@
-* Crear administrador (Create admin user)
+* Crear administrador (Create admin user)  
 Call: _URL:PORT/usuario/admin_
 ```
 HttpGet
@@ -14,7 +14,7 @@ Creates an administrator user.
         "msg" : "Error description"
     }
 ```
-* ¿Existe usuario? (User exists?)
+* ¿Existe usuario? (User exists?)  
 Call: _URL:PORT/usuario/usuario/user_
 ```
 HttpGet
@@ -32,7 +32,7 @@ Checks if an user name exists.
         "msg" : "Error description"
     }
 ```
-* ¿Existe correo? (E-Mail exists?)
+* ¿Existe correo? (E-Mail exists?)  
 Call: _URL:PORT/usuario/correo/email_
 ```
 HttpGet
@@ -50,7 +50,7 @@ Checks if an email exists.
         "msg" : "Error description"
     }
 ```
-* Crear usuario (Create user)
+* Crear usuario (Create user)  
 Call: _URL:PORT/usuario_
 ```
 HttpPost
@@ -76,7 +76,7 @@ Creates an user.
         "msg" : "Error description"
     }
 ```
-* Modificar usuario (Update user)
+* Modificar usuario (Update user)  
 Call: _URL:PORT/usuario/id_
 ```
 HttpPut
@@ -101,7 +101,7 @@ Updates an user name related to an user.
         "msg" : "Error description"
     }
 ```
-* Modificar contraseña (Update password)
+* Modificar contraseña (Update password)  
 Call: _URL:PORT/usuario/contrasena/id_
 ```
 HttpPut
@@ -125,6 +125,6 @@ Updates a password related to an user.
         "msg" : "Error description"
     }
 ```
-* Modificar estado usuario (Update user status)
+* Modificar estado usuario (Update user status)  
 ```
 ```
