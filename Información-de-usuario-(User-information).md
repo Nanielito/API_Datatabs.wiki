@@ -24,7 +24,6 @@ Gets an user information.
     {
         "msg" : "Error description"
     }
-    Or an exception.
 ```
 * Crear información de usuario (Create user information)
 ```
@@ -58,7 +57,6 @@ Creates the information related to an user.
     {
         "msg" : "Error description"
     }
-    Or an exception.
 ```
 * Modificar información de usuario (Update user information)
 ```
@@ -94,5 +92,4 @@ Updates the information related to an user.
     {
         "msg" : "Error description"
     }
-    Or an exception.
 ```
