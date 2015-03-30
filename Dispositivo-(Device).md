@@ -1,7 +1,7 @@
 * Buscar dispositivo (Get device)
 ```
 ```
-* Buscar eventos(Get events)
+* Buscar eventos (Get events)
 ```
 HttpGet
 Gets active device's events.
@@ -103,6 +103,29 @@ Creates a relation between a device and a branch office.
     A JSON string:
     {
         "msg" : "OK - Base64EncodeString(device id)"
+    }
+@error
+    A JSON string:
+    {
+        "msg" : "Error description"
+    }
+```
+* Asociar dispositivo a evento (Associate a device to an event)
+```
+HttpPut
+Creates a relation between a device and an event.
+@param
+    A request url parameter (an IMEI's device or id in Base64 related to the device that we want to update).
+@param
+    A JSON request body (fields to update should be set with a value):
+    {
+        "param"       : "Base64EncodeString(xxxxy0z1-0000-zzz0-xyxy-10yy0xxy|1)",  A string in Base64 that represents an user session or id related to the user that creates the request.
+        "evento"      : "XXXXX"                                                    An integer identifier that represents the event that we will associate to the device.
+    }
+@return
+    A JSON string:
+    {
+        "msg" : "OK - Base64EncodeString(relation id)"
     }
 @error
     A JSON string:
