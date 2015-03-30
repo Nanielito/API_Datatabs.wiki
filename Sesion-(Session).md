@@ -22,7 +22,7 @@ Creates a session unique id.
         "msg" : "Error description"
     }
 ```
-* Reautenticar (Re-authenticate)
+* Reautenticar (Re-authenticate)  
 Call: _URL:PORT/sesion/reautenticar_
 ```
 HttpPost
@@ -45,7 +45,7 @@ Updates a session unique id previously created.
         "msg" : "Error description"
     }
 ```
-* Desautenticar (De-authenticate)
+* Desautenticar (De-authenticate)  
 Call: _URL:PORT/sesion/desautenticar_
 ```
 HttpPost
