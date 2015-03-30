@@ -1,4 +1,4 @@
-* Buscar sucursal (Search branch office)
+* Buscar sucursal (Get branch office)
 ```
 
 ```
@@ -25,7 +25,6 @@ Creates a branch office.
     {
         "msg" : "Error description"
     }
-    Or an exception.
 ```
 * Modificar sucursal (Update branch office)
 ```
@@ -52,5 +51,4 @@ Updates a branch office.
     {
         "msg" : "Error description"
     }
-    Or an exception.
 ```
