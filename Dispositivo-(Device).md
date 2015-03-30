@@ -1,7 +1,7 @@
-* Buscar dispositivo (Search device)
+* Buscar dispositivo (Get device)
 ```
 ```
-* Buscar eventos(Search events)
+* Buscar eventos(Get events)
 ```
 HttpGet
 Gets active device's events.
@@ -24,7 +24,10 @@ Gets active device's events.
         ...
     ]
 @error
-    An exception.
+    A JSON string:
+    {
+        "msg" : "Error description"
+    }
 ```
 * Crear dispositivo (Create device)
 ```
@@ -53,7 +56,6 @@ Creates a device.
     {
         "msg" : "Error description"
     }
-    Or an exception.
 ```
 * Modificar dispositivo (Update device)
 ```
@@ -84,7 +86,6 @@ Updates a device.
     {
         "msg" : "Error description"
     }
-    Or an exception.
 ```
 * Asociar dispositivo a sucursal (Associate device to a branch office)
 ```
@@ -108,7 +109,6 @@ Creates a relation between a device and a branch office.
     {
         "msg" : "Error description"
     }
-    Or an exception.
 ```
 * Validar dispositivo (Validate device)
 ```
@@ -126,5 +126,4 @@ Checks if a device stills on-line and updates its revision date.
     {
         "msg" : "Error description"
     }
-    Or an exception.
 ```
