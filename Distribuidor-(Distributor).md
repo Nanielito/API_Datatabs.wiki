@@ -1,4 +1,4 @@
-* Buscar distribuidor (Search distributor)
+* Buscar distribuidor (Get distributor)
 ```
 
 ```
@@ -30,7 +30,6 @@ Creates a distributor.
     {
         "msg" : "Error description"
     }
-    Or an exception.
 ```
 * Modificar distribuidor (Update distributor)
 ```
@@ -62,5 +61,4 @@ Updates a distributor.
     {
         "msg" : "Error description"
     }
-    Or an exception.
 ```
