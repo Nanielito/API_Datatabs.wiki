@@ -1,6 +1,30 @@
 * Buscar evento (Get event)
 ```
-
+HttpGet
+Gets an event or various events.
+@param
+    A request url list parameters (an id in Base64 related to the company, an integer related to an offset and an id in Base64 related to an event, it could be optional.)
+@return
+    A JSON string:
+    [
+        {
+            "id_evento"   : "Base64EncodeString(XXXXX)",    A string in Base64 that represents the identifier related to an event.
+            "evento"      : "XXXXX",                        A string that represents the event's name.
+            "descripcion" : "XXXXX",                        A string that represents the event's description.
+            "fechaInicio" : "YYYY-MM-DD HH:mm:ss",          A string that represents the event's start date.
+            "fechaFin"    : "YYYY-MM-DD HH:mm:ss",          A string that represents the event's end date.
+            "flujo"       : [{ XXXXX }],                    A JSON string that represents the event's flow.
+            "imagen"      : "XXXXX",                        A string that represents the image file name related to an event.
+            "id_empresa"  : "Base64EncodeString(XXXXX)",    A string in Base64 that represents the identifier related to an company.
+            "empresa"     : "XXXXX"                         A string that represents the company's name.
+        },
+        ...
+    ]
+@error
+    A JSON string:
+    {
+        "msg" : "Error description"
+    }
 ```
 * Crear evento (Create event)
 ```
