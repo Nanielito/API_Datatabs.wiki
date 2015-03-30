@@ -1,7 +1,7 @@
-* Buscar información de usuario (Search user information)
+* Buscar información de usuario (Get user information)
 ```
 ```
-* Buscar información resumida de usuario (Search user resume information)
+* Buscar información resumida de usuario (Get user resume information)
 ```
 HttpGet
 Gets an user information.
