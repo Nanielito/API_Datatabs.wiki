@@ -1,4 +1,4 @@
-* Buscar consumidor (Search client)
+* Buscar consumidor (Get client)
 ```
 
 ```
@@ -31,7 +31,6 @@ Creates a client.
     {
         "msg" : "Error description"
     }
-    Or an exception.
 ```
 * Modificar consumidor (Update client)
 ```
@@ -64,5 +63,4 @@ Updates a client.
     {
         "msg" : "Error description"
     }
-    Or an exception.
 ```
