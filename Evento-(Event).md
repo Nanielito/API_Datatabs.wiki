@@ -4,7 +4,10 @@ HttpGet
 Gets an event or various events.
 @param
     A request url list parameters:
-        An id in Base64 related to the company, an id in Base64 related to the branch office (this can be 0), an integer related to an offset and an id in Base64 related to an event (this can be optional).
+        - An id in Base64 related to the company
+        - An id in Base64 related to the branch office (this can be 0)
+        - An integer related to an offset
+        - An id in Base64 related to an event (this can be optional)
 @return
     A JSON string:
     [
