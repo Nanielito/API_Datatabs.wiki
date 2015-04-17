@@ -1,7 +1,8 @@
 * Buscar dispositivo (Get device)
 ```
 ```
-* Buscar eventos (Get events)
+* Buscar eventos (Get events)  
+Call: _URL:PORT/dispositivo/:imei or URL:PORT/dispositivo/:id_
 ```
 HttpGet
 Gets active device's events.
@@ -29,7 +30,8 @@ Gets active device's events.
         "msg" : "Error description"
     }
 ```
-* Crear dispositivo (Create device)
+* Crear dispositivo (Create device)  
+Call: _URL:PORT/dispositivo_
 ```
 HttpPost
 Creates a device.
@@ -60,7 +62,8 @@ Creates a device.
 * Modificar dispositivo (Update device)
 ```
 HttpPut
-Updates a device.
+Updates a device.  
+Call: _URL:PORT/dispositivo/:imei or URL:PORT/dispositivo/:id_
 @param
     A request url parameter (an IMEI's device or id in Base64 related to the device that we want to update).
 @param
@@ -87,7 +90,8 @@ Updates a device.
         "msg" : "Error description"
     }
 ```
-* Asociar dispositivo a sucursal (Associate device to a branch office)
+* Asociar dispositivo a sucursal (Associate device to a branch office)  
+Call: _URL:PORT/dispositivo/sucursal/:imei or URL:PORT/dispositivo/sucursal/:id_
 ```
 HttpPut
 Creates a relation between a device and a branch office.
@@ -110,7 +114,8 @@ Creates a relation between a device and a branch office.
         "msg" : "Error description"
     }
 ```
-* Asociar dispositivo a evento (Associate a device to an event)
+* Asociar dispositivo a evento (Associate a device to an event)  
+Call: _URL:PORT/dispositivo/evento/:imei or URL:PORT/dispositivo/evento/:id_
 ```
 HttpPut
 Creates a relation between a device and an event.
@@ -136,7 +141,8 @@ Creates a relation between a device and an event.
 * Validar dispositivo (Validate device)
 ```
 HttpPut
-Checks if a device stills on-line and updates its revision date.
+Checks if a device stills on-line and updates its revision date.  
+Call: _URL:PORT/dispositivo/validar/:imei or URL:PORT/dispositivo/validar/:id_
 @param
     A request url parameter (an IMEI's device or id in Base64 related to the device that we want to update).
 @return
