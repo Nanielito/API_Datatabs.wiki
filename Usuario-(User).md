@@ -77,7 +77,7 @@ Creates an user.
     }
 ```
 * Modificar usuario (Update user)  
-Call: _URL:PORT/usuario/:id o URL:PORT/usuario/:sesion_
+Call: _URL:PORT/usuario/:id or URL:PORT/usuario/:sesion_
 ```
 HttpPut
 Updates an user name related to an user.
@@ -102,7 +102,7 @@ Updates an user name related to an user.
     }
 ```
 * Modificar contraseña (Update password)  
-Call: _URL:PORT/usuario/contrasena/:id o URL:PORT/usuario/contrasena/:sesion_
+Call: _URL:PORT/usuario/contrasena/:id or URL:PORT/usuario/contrasena/:sesion_
 ```
 HttpPut
 Updates a password related to an user.
