@@ -59,11 +59,11 @@ Creates a device.
         "msg" : "Error description"
     }
 ```
-* Modificar dispositivo (Update device)
+* Modificar dispositivo (Update device)  
+Call: _URL:PORT/dispositivo/:imei or URL:PORT/dispositivo/:id_
 ```
 HttpPut
 Updates a device.  
-Call: _URL:PORT/dispositivo/:imei or URL:PORT/dispositivo/:id_
 @param
     A request url parameter (an IMEI's device or id in Base64 related to the device that we want to update).
 @param
@@ -138,11 +138,11 @@ Creates a relation between a device and an event.
         "msg" : "Error description"
     }
 ```
-* Validar dispositivo (Validate device)
+* Validar dispositivo (Validate device)  
+Call: _URL:PORT/dispositivo/validar/:imei or URL:PORT/dispositivo/validar/:id_
 ```
 HttpPut
 Checks if a device stills on-line and updates its revision date.  
-Call: _URL:PORT/dispositivo/validar/:imei or URL:PORT/dispositivo/validar/:id_
 @param
     A request url parameter (an IMEI's device or id in Base64 related to the device that we want to update).
 @return
