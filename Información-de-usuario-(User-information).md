@@ -46,8 +46,8 @@ Creates the information related to an user.
         "tipoUsuario" : 0,                                                          An integer identifier that represents the user type related to the user whom we want to create his/her information.
         "ciudad"      : 0,                                                          An integer identifier that represents the city related to the user whom we want to create his/her information.
         "idioma"      : 0,                                                          An integer identifier that represents the language related to the user whom we want to create his/her information. This field can be optional.
-        "sede"        : "Base64EncodeString(1)",                                    An integer identifier that represents the working place related to the user whom we want to create his/her information. If the type user value is 1, this field can be optional.
-        "usuario"     : "Base64EncodeString(1)"                                     An integer identifier that represents the user id related to the user whom we want to create his/her information.
+        "sede"        : "Base64EncodeString(1)",                                    An integer identifier in Base64 that represents the working place related to the user whom we want to create his/her information. If the type user value is 1, this field can be optional.
+        "usuario"     : "Base64EncodeString(1)"                                     An integer identifier in Bae64 that represents the user id related to the user whom we want to create his/her information.
     }
 @return
     A JSON string:
@@ -82,7 +82,7 @@ Updates the information related to an user.
         "tipoUsuario" : 0,                                                          An integer identifier that represents the user type related to the user whom we want to create his/her information.
         "ciudad"      : 0,                                                          An integer identifier that represents the city related to the user whom we want to create his/her information.
         "idioma"      : 0,                                                          An integer identifier that represents the language related to the user whom we want to create his/her information.
-        "sede"        : "Base64EncodeString(1)",                                    An integer identifier that represents the working place related to the user whom we want to create his/her information.
+        "sede"        : "Base64EncodeString(1)",                                    An integer identifier in Base64 that represents the working place related to the user whom we want to create his/her information.
         "activo"      : 1                                                           An integer that represents the user status (1 for active and 0 for inactive) related to the user whom we want to create his/her information.
     }
 @return
