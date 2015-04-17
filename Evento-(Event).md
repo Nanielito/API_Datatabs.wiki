@@ -1,4 +1,5 @@
-* Buscar evento (Get event)
+* Buscar evento (Get event)  
+Call: _URL:PORT/evento/:empresa/:sucursal/:offset/:id? or URL:PORT/evento/:empresa/:sucursal/next/:offset/:id or URL:PORT/evento/:empresa/:sucursal/previous/:offset/:id_
 ```
 HttpGet
 Gets an event or various events.
@@ -32,7 +33,8 @@ Gets an event or various events.
         "msg" : "Error description"
     }
 ```
-* Crear evento (Create event)
+* Crear evento (Create event)  
+Call: _URL:PORT/evento_
 ```
 HttpPost
 Creates an event.
@@ -56,7 +58,8 @@ Creates an event.
         "msg" : "Error description"
     }
 ```
-* Modificar evento (Update event)
+* Modificar evento (Update event)  
+Call: _URL:PORT/evento/:id_
 ```
 HttpPut
 Updates an event.
@@ -83,7 +86,8 @@ Updates an event.
         "msg" : "Error description"
     }
 ```
-* Asociar evento a sucursal (Associate an event to a branch office)
+* Asociar evento a sucursal (Associate an event to a branch office)  
+Call: _URL:PORT/evento/sucursal/:id_
 ```
 HttpPut
 Creates a relation between an event and a branch office.
