@@ -11,14 +11,14 @@ Gets an user information.
 @return
     A JSON string:
     {
-        "nombre"            : "XXXXX",  A string that represents the user name.
-        "apellido"          : "XXXXX",  A string that represents the user last name.
-        "perfil"            : 0,        An integer identifier that represents the profile related to the user.
-        "idioma"            : 0,        An integer identifier that represents the language related to the user.
-        "superdistribuidor" : X,        An integer identifier in Base64 that represents the super distributor related to the user. This field applies when the profile value is 2 and 3.
-        "distribuidor"      : X,        An integer identifier in Base64 that represents the distributor related to the user. This field applies when the profile value is 3 and 4.
-        "empresa"           : X,        An integer identifier in Base64 that represents the company related to the user. This field applies when the profile value is 4 and 5.
-        "sucursal"          : X         An integer identifier in Base64 that represents the branch office related to the user. This field applies when the profile value is 5.
+        "nombre"            : "XXXXX",                 A string that represents the user name.
+        "apellido"          : "XXXXX",                 A string that represents the user last name.
+        "perfil"            : 0,                       An integer identifier that represents the profile related to the user.
+        "idioma"            : 0,                       An integer identifier that represents the language related to the user.
+        "superdistribuidor" : "Base64EncodeString(1)", An integer identifier in Base64 that represents the super distributor related to the user. This field applies when the profile value is 2 and 3.
+        "distribuidor"      : "Base64EncodeString(1)", An integer identifier in Base64 that represents the distributor related to the user. This field applies when the profile value is 3 and 4.
+        "empresa"           : "Base64EncodeString(1)", An integer identifier in Base64 that represents the company related to the user. This field applies when the profile value is 4 and 5.
+        "sucursal"          : "Base64EncodeString(1)"  An integer identifier in Base64 that represents the branch office related to the user. This field applies when the profile value is 5.
     }
 @error
     A JSON string:
@@ -46,8 +46,8 @@ Creates the information related to an user.
         "tipoUsuario" : 0,                                                          An integer identifier that represents the user type related to the user whom we want to create his/her information.
         "ciudad"      : 0,                                                          An integer identifier that represents the city related to the user whom we want to create his/her information.
         "idioma"      : 0,                                                          An integer identifier that represents the language related to the user whom we want to create his/her information. This field can be optional.
-        "sede"        : 0,                                                          An integer identifier that represents the working place related to the user whom we want to create his/her information. If the type user value is 1, this field can be optional.
-        "usuario"     : 0                                                           An integer identifier that represents the user id related to the user whom we want to create his/her information.
+        "sede"        : "Base64EncodeString(1)",                                    An integer identifier that represents the working place related to the user whom we want to create his/her information. If the type user value is 1, this field can be optional.
+        "usuario"     : "Base64EncodeString(1)"                                     An integer identifier that represents the user id related to the user whom we want to create his/her information.
     }
 @return
     A JSON string:
@@ -82,7 +82,7 @@ Updates the information related to an user.
         "tipoUsuario" : 0,                                                          An integer identifier that represents the user type related to the user whom we want to create his/her information.
         "ciudad"      : 0,                                                          An integer identifier that represents the city related to the user whom we want to create his/her information.
         "idioma"      : 0,                                                          An integer identifier that represents the language related to the user whom we want to create his/her information.
-        "sede"        : 0,                                                          An integer identifier that represents the working place related to the user whom we want to create his/her information.
+        "sede"        : "Base64EncodeString(1)",                                    An integer identifier that represents the working place related to the user whom we want to create his/her information.
         "activo"      : 1                                                           An integer that represents the user status (1 for active and 0 for inactive) related to the user whom we want to create his/her information.
     }
 @return
