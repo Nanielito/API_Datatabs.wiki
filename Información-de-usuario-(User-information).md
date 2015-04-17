@@ -15,10 +15,10 @@ Gets an user information.
         "apellido"          : "XXXXX",  A string that represents the user last name.
         "perfil"            : 0,        An integer identifier that represents the profile related to the user.
         "idioma"            : 0,        An integer identifier that represents the language related to the user.
-        "superdistribuidor" : 0,        An integer identifier that represents the super distributor related to the user. This field applies when the profile value is 2 and 3.
-        "distribuidor"      : 0,        An integer identifier that represents the distributor related to the user. This field applies when the profile value is 3 and 4.
-        "empresa"           : 0,        An integer identifier that represents the company related to the user. This field applies when the profile value is 4 and 5.
-        "sucursal"          : 0         An integer identifier that represents the branch office related to the user. This field applies when the profile value is 5.
+        "superdistribuidor" : X,        An integer identifier in Base64 that represents the super distributor related to the user. This field applies when the profile value is 2 and 3.
+        "distribuidor"      : X,        An integer identifier in Base64 that represents the distributor related to the user. This field applies when the profile value is 3 and 4.
+        "empresa"           : X,        An integer identifier in Base64 that represents the company related to the user. This field applies when the profile value is 4 and 5.
+        "sucursal"          : X         An integer identifier in Base64 that represents the branch office related to the user. This field applies when the profile value is 5.
     }
 @error
     A JSON string:
