@@ -15,7 +15,7 @@ Creates an administrator user.
     }
 ```
 * ¿Existe usuario? (User exists?)  
-Call: _URL:PORT/usuario/usuario/user_
+Call: _URL:PORT/usuario/usuario/:user_
 ```
 HttpGet
 Checks if an user name exists.
@@ -33,7 +33,7 @@ Checks if an user name exists.
     }
 ```
 * ¿Existe correo? (E-Mail exists?)  
-Call: _URL:PORT/usuario/correo/email_
+Call: _URL:PORT/usuario/correo/:email_
 ```
 HttpGet
 Checks if an email exists.
@@ -77,7 +77,7 @@ Creates an user.
     }
 ```
 * Modificar usuario (Update user)  
-Call: _URL:PORT/usuario/id_
+Call: _URL:PORT/usuario/:id o URL:PORT/usuario/:sesion_
 ```
 HttpPut
 Updates an user name related to an user.
@@ -102,7 +102,7 @@ Updates an user name related to an user.
     }
 ```
 * Modificar contraseña (Update password)  
-Call: _URL:PORT/usuario/contrasena/id_
+Call: _URL:PORT/usuario/contrasena/:id o URL:PORT/usuario/contrasena/:sesion_
 ```
 HttpPut
 Updates a password related to an user.
