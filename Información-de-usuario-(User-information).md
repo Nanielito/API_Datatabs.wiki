@@ -2,6 +2,7 @@
 ```
 ```
 * Buscar información resumida de usuario (Get user resume information)
+Call: _URL:PORT/usuariod/:id or URL:PORT/usuariod/:sesion_ 
 ```
 HttpGet
 Gets an user information.
@@ -26,6 +27,7 @@ Gets an user information.
     }
 ```
 * Crear información de usuario (Create user information)
+Call: _URL:PORT/usuariod_
 ```
 HttpPost
 Creates the information related to an user.
@@ -59,6 +61,7 @@ Creates the information related to an user.
     }
 ```
 * Modificar información de usuario (Update user information)
+Call: _URL:PORT/usuariod/:id o URL:PORT/usuariod/:sesion_
 ```
 HttpPut
 Updates the information related to an user.
