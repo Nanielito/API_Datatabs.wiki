@@ -1,5 +1,8 @@
 * Buscar evento (Get event)  
-Call: _URL:PORT/evento/:empresa/:sucursal/:offset/:id? or URL:PORT/evento/:empresa/:sucursal/next/:offset/:id or URL:PORT/evento/:empresa/:sucursal/previous/:offset/:id_
+Call:  
+    _URL:PORT/evento/:empresa/:sucursal/:offset/:id? or_  
+    _URL:PORT/evento/:empresa/:sucursal/next/:offset/:id or_  
+    _URL:PORT/evento/:empresa/:sucursal/previous/:offset/:id_
 ```
 HttpGet
 Gets an event or various events.
