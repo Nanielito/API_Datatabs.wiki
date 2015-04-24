@@ -2,7 +2,7 @@
 ```
 ```
 * Buscar información resumida de usuario (Get user resume information)  
-Call: _URL:PORT/usuariod/:id or URL:PORT/usuariod/:sesion_  
+Call: _URL:PORT/usuariod/info/:id or URL:PORT/usuariod/info/:sesion_  
 ```
 HttpGet
 Gets an user information.
