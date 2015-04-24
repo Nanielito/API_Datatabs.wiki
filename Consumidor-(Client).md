@@ -65,6 +65,7 @@ Updates a client.
     }
 ```
 * Validar consumidor (Validate client)  
+Call: _URL:PORT/consumidor/validar/:contactnumber_ 
 ```
 HttpPut
 Validates a client.
