@@ -5,13 +5,10 @@ Call:
     _URL:PORT/evento/:empresa/:sucursal/previous/:offset/:id_
 ```
 HttpGet
-Gets an event or various events.
+Gets an event or many events.
 @param
     A request url list parameters:
-        - An id in Base64 related to the company
-        - An id in Base64 related to the branch office (this can be 0)
-        - An integer related to an offset
-        - An id in Base64 related to an event (this can be optional)
+    An id in Base64 related to the company (this can be 0), an id in Base64 related to the branch office (this can be 0), an integer related to an offset and an id in Base64 related to an event (this can be optional).
 @return
     A JSON string:
     [
@@ -23,9 +20,9 @@ Gets an event or various events.
             "fechaFin"    : "YYYY-MM-DD HH:mm:ss",          A string that represents the event's end date.
             "flujo"       : [{ XXXXX }],                    A JSON string that represents the event's flow.
             "imagen"      : "XXXXX",                        A string that represents the image file name related to an event.
-            "id_empresa"  : "Base64EncodeString(1)",        A string in Base64 that represents the identifier related to a company.
-            "empresa"     : "XXXXX"                         A string that represents the company's name.
-            "id_sucursal" : "Base64EncodeString(1)",        A string in Base64 that represents the identifier related to a branch office. This field can be optional if the office request  parameter value is 0.
+            "id_empresa"  : "Base64EncodeString(1)",        A string in Base64 that represents the identifier related to a company. This field can be optional if the company request parameter value is 0.
+            "empresa"     : "XXXXX"                         A string that represents the company's name. This field can be optional if the company request parameter value is 0.
+            "id_sucursal" : "Base64EncodeString(1)",        A string in Base64 that represents the identifier related to a branch office. This field can be optional if the office request parameter value is 0.
             "sucursal"    : "XXXXX"                         A string that represents the branch office's name. This field can be optional if the office request parameter value is 0.
         },
         ...
