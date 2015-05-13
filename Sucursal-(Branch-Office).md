@@ -1,6 +1,31 @@
 * Buscar sucursal (Get branch office)
+Call:  
+URL:PORT/sucursal/:empresa/:offset/:id? or  
+URL:PORT/sucursal/:empresa/next/:offset/:id or  
+URL:PORT/sucursal/:empresa/previous/:offset/:id  
 ```
-
+HttpGet
+Gets a branch office or many branch offices.
+@param
+    A request url list parameters:
+    An id in Base64 related to the company, and an integer related to an offset and an id in Base64 related to a branch office (this can be optional).
+@return
+    A JSON string:
+    [
+       {
+           "id_sucursal" : "Base64EncodeString(1)", A string in Base64 that represents the identifier related to a branch office.
+           "sucursal"    : "XXXXX"                  A string that represents the branch office's name.
+           "direccion"   : "XXXXX"                  A string that represents the branch office's address.
+           "id_ciudad"   : 0,                       An integer that represents the city related to the branch office.
+           "ciudad"      : "XXXXX"                  A string that represents the city's name.
+       },
+       ...
+    ]
+@error
+    A JSON string:
+    {
+        "msg" : "Error description"
+    }
 ```
 * Crear sucursal (Create branch office)
 ```
