@@ -1,13 +1,17 @@
 * Buscar dispositivo (Get device)
 ```
 ```
+* Existe dispositivo (Exists device)
+Call: _URL:PORT/dispositivo/dispositivo/:uuid_
+```
+```
 * Buscar eventos (Get events)  
-Call: _URL:PORT/dispositivo/:imei or URL:PORT/dispositivo/:id_
+Call: _URL:PORT/dispositivo/:uuid or URL:PORT/dispositivo/:id_
 ```
 HttpGet
 Gets active device's events.
 @param
-    A request url parameter (an IMEI's device or id in Base64 related to the device that we want to get their events).
+    A request url parameter (an uuid's device or id in Base64 related to the device that we want to get their events).
 @return
     A JSON string:
     [
@@ -39,7 +43,7 @@ Creates a device.
     A JSON request body:
     {
         "param"            : "Base64EncodeString(xxxxy0z1-0000-zzz0-xyxy-10yy0xxy|1)",  A string in Base64 that represents an user session or id related to the user that creates the request.
-        "identificador"    : "XXXXX",                                                   A string that represents the identifier (e.g. IMEI) related to the device which we want to create.
+        "identificador"    : "XXXXX",                                                   A string that represents the identifier (e.g. uuid) related to the device which we want to create.
         "nombre"           : "XXXXX",                                                   A string that represents the name related to the device which we want to create.
         "marca"            : "XXXXX",                                                   A string that represents the brand related to the device which we want to create.
         "modelo"           : "XXXXX",                                                   A string that represents the model related to the device which we want to create.
@@ -60,17 +64,17 @@ Creates a device.
     }
 ```
 * Modificar dispositivo (Update device)  
-Call: _URL:PORT/dispositivo/:imei or URL:PORT/dispositivo/:id_
+Call: _URL:PORT/dispositivo/:uuid or URL:PORT/dispositivo/:id_
 ```
 HttpPut
 Updates a device.  
 @param
-    A request url parameter (an IMEI's device or id in Base64 related to the device that we want to update).
+    A request url parameter (an uuid's device or id in Base64 related to the device that we want to update).
 @param
     A JSON request body (Fields to update should be set with a value):
     {
         "param"            : "Base64EncodeString(xxxxy0z1-0000-zzz0-xyxy-10yy0xxy|1)",  A string in Base64 that represents an user session or id related to the user that creates the request.
-        "identificador"    : "XXXXX",                                                   A string that represents the identifier (e.g. IMEI) related to the device which we want to create.
+        "identificador"    : "XXXXX",                                                   A string that represents the identifier (e.g. uuid) related to the device which we want to create.
         "nombre"           : "XXXXX",                                                   A string that represents the name related to the device which we want to create.
         "marca"            : "XXXXX",                                                   A string that represents the brand related to the device which we want to create.
         "modelo"           : "XXXXX",                                                   A string that represents the model related to the device which we want to create.
@@ -91,12 +95,12 @@ Updates a device.
     }
 ```
 * Asociar dispositivo a sucursal (Associate device to a branch office)  
-Call: _URL:PORT/dispositivo/sucursal/:imei or URL:PORT/dispositivo/sucursal/:id_
+Call: _URL:PORT/dispositivo/sucursal/:uuid or URL:PORT/dispositivo/sucursal/:id_
 ```
 HttpPut
 Creates a relation between a device and a branch office.
 @param
-    A request url parameter (an IMEI's device or id in Base64 related to the device that we want to update).
+    A request url parameter (an uuid's device or id in Base64 related to the device that we want to update).
 @param
     A JSON request body (fields to update should be set with a value):
     {
@@ -115,12 +119,12 @@ Creates a relation between a device and a branch office.
     }
 ```
 * Asociar dispositivo a evento (Associate a device to an event)  
-Call: _URL:PORT/dispositivo/evento/:imei or URL:PORT/dispositivo/evento/:id_
+Call: _URL:PORT/dispositivo/evento/:uuid or URL:PORT/dispositivo/evento/:id_
 ```
 HttpPut
 Creates a relation between a device and an event.
 @param
-    A request url parameter (an IMEI's device or id in Base64 related to the device that we want to update).
+    A request url parameter (an uuid's device or id in Base64 related to the device that we want to update).
 @param
     A JSON request body (fields to update should be set with a value):
     {
@@ -139,12 +143,12 @@ Creates a relation between a device and an event.
     }
 ```
 * Validar dispositivo (Validate device)  
-Call: _URL:PORT/dispositivo/validar/:imei or URL:PORT/dispositivo/validar/:id_
+Call: _URL:PORT/dispositivo/validar/:uuid or URL:PORT/dispositivo/validar/:id_
 ```
 HttpPut
 Checks if a device stills on-line and updates its revision date.  
 @param
-    A request url parameter (an IMEI's device or id in Base64 related to the device that we want to update).
+    A request url parameter (an uuid's device or id in Base64 related to the device that we want to update).
 @return
     A JSON string:
     {
