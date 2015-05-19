@@ -1,9 +1,23 @@
 * Buscar dispositivo (Get device)
 ```
 ```
-* Existe dispositivo (Exists device)
+* Existe dispositivo (Exists device)  
 Call: _URL:PORT/dispositivo/dispositivo/:uuid_
 ```
+HttpGet
+Checks if a device exists.
+@param
+    A request url parameter (a device identifier).
+@return
+    A JSON string:
+    {
+        "msg" : true (or false)
+    }
+@error
+    A JSON string:
+    {
+        "msg" : "Error description"
+    }
 ```
 * Buscar eventos (Get events)  
 Call: _URL:PORT/dispositivo/:uuid or URL:PORT/dispositivo/:id_
